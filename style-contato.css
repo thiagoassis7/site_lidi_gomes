@@ -249,7 +249,7 @@ a{
 
 }
 
-@media screen and (max-width: 768px){
+@media screen and (max-width: 778px){
 
     header{
         flex-direction: column;
@@ -320,5 +320,14 @@ a{
 
     .indication{
         bottom: 20px;
+      
+    }
+
+    .container{
+        overflow-y: auto;
+    }
+
+    .dots{opacity: 0;
+        
     }
 }

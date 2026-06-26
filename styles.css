@@ -420,5 +420,9 @@ a{
     .container{
         overflow-y: auto;
     }
+
+    .dots{
+      opacity: 0;
 }
+
 
