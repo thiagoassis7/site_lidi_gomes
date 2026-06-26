@@ -10,7 +10,7 @@ body{
     background-color: #0f0f0f1e;
     color: #fff;
     font-size: 16px;
-    overflow: hidden;/*  essa funçao serve para nao dar scroll na tela */
+    overflow-x: hidden;/*  essa funçao serve para nao dar scroll na tela */
 }
 
 header{
@@ -324,10 +324,16 @@ a{
     }
 
     .container{
-        overflow-y: auto;
+      overflow-y: auto;
+      min-height: 100dvh;
+      position: relative;
+      background: linear-gradient(135deg,#0f0f0f1e 0%,#1f1f3a 100%);
+      overflow: hidden;
+}
     }
 
     .dots{opacity: 0;
         
     }
-}
+
+
