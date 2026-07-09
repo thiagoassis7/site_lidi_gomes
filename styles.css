@@ -420,11 +420,12 @@ a{
     }
 
     .container{
-        overflow-y: auto;
-      min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 100dvh;
     position: relative;
     background: linear-gradient(135deg,#0f0f0f1e 0%,#1f1f3a 100%);
-    overflow: hidden;
+    
      
     }
 
@@ -438,7 +439,7 @@ a{
     
 }
 
-@media screen and (max-width: 900px){
+@media screen and (orientation: landscape) and (max-height: 600px)  {
 
     header{
         flex-direction: column;
@@ -460,7 +461,8 @@ a{
     .item{
         flex-direction: column;
         justify-content: center;
-        padding-top: 120px;
+        padding-top: 50px;
+        overflow-y: auto;
     }
 
     .content{
@@ -476,10 +478,11 @@ a{
     }
 
     .product-img img{
-        max-width: 80%;
+        object-fit: contain;
+        max-width: 40vh;
         height: auto;
-        padding: 0px, 4px, 4px, 4px;
-        margin: 0px, 0px, 0px, 0px;
+        padding: 0px 4px 4px 4px;
+        margin: 0px 0px 0px 0px;
     }
 
     .product-tag{
@@ -515,11 +518,12 @@ a{
     }
 
     .container{
-        overflow-y: auto;
-      min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 100dvh;
     position: relative;
     background: linear-gradient(135deg,#0f0f0f1e 0%,#1f1f3a 100%);
-    overflow: hidden;
+    
      
     }
 
